@@ -1,6 +1,9 @@
 # Spécifications
 
 ## Architecture de l'application
+## Schéma de base de données
+![](https://i.imgur.com/vwpMAxB.png)
+
 ## Maquette de l'application
 ![](https://i.imgur.com/QBxGAYN.png)
 ![](https://i.imgur.com/WGmfbou.png)
