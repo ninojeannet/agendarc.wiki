@@ -2,7 +2,7 @@
 
 ## Architecture de l'application
 ## Schéma de base de données
-![](https://i.imgur.com/vwpMAxB.png)
+![](https://i.imgur.com/nxCVuDI.png)
 
 ## Maquette de l'application
 ![](https://i.imgur.com/QBxGAYN.png)
