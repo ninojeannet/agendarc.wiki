@@ -2,6 +2,7 @@
 
 ## Architecture de l'application
 ## Schéma de base de données
+Les tables Has et Follow sont créée automatiquement en spécification @ManyToMany dans les autres tables
 ![](https://i.imgur.com/nxCVuDI.png)
 
 ## Maquette de l'application
